@@ -11,7 +11,7 @@
 - 👨‍💻 +2 anos de experiência em projetos pessoais
 
 - 🛠️ Minhas ferramentas principais são: HTML/CSS, JavaScript e Java/SpringBoot.
-- 
+  
 - 🤝 Procurando ativamente um estágio na área em Desenvolvimento FullStack e Desenvolvimento Web.
 
 <!-- Section lenguages and tools -->
